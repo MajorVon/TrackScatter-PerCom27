@@ -1,0 +1,2 @@
+capture_id,method,kind,file,reference_file,scene,distance_m,covered_symbols,truth_bits,interface,duration_sec,threshold,start_symbol,mcs,psdu_length,timing_repetitions
+fig11_tag16_R2D,R2D,pcap,fig11_cots_tag16_20s.pcap,reference_payload.hex,bench,0,1,1001101010011010,cots_nic,20,20,13,0,254,1

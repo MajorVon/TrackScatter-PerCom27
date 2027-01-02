@@ -1,0 +1,7 @@
+*/results/captures/
+__pycache__/
+*.asv
+*.bak
+.DS_Store
+implementation/tag_vivado/build/
+implementation/tag_vivado/vivado/

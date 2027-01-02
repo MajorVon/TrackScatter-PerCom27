@@ -1,0 +1,2 @@
+capture_id,source_file,truth_bits,interface,duration_sec,target_packets,unique_payloads
+fig11_tag16_R2D,fig11_cots_tag16_20s.pcap,1001101010011010,cots_nic,20,17303,9767

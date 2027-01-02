@@ -1,0 +1,38 @@
+{
+  "title": "TrackScatter: PerCom 2027 Artifact — The Validity Trap: Rethinking Codeword Translation for OFDM Backscatter",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "access_right": "open",
+  "license": "MIT",
+  "description": "Official PerCom 2027 Artifact Evaluation release for Paper #265: The Validity Trap: Rethinking Codeword Translation for OFDM Backscatter. Includes the IEEE 802.11n OFDM backscatter simulation framework, EBAZ4205 Zynq-7010 tag FPGA Vivado design, recorded COTS Wi-Fi PCAP and ADALM-Pluto SDR IQ captures, offline replay decoding pipelines, and vector-PDF plotting scripts. Software and scripts are licensed under MIT; captured wireless traces are licensed under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Feng, Minjie",
+      "affiliation": "University of Science and Technology of China"
+    },
+    {
+      "name": "Qiao, Shuang",
+      "affiliation": "University of Science and Technology of China"
+    },
+    {
+      "name": "Wu, Weiqi",
+      "affiliation": "University of Science and Technology of China"
+    },
+    {
+      "name": "Yang, Yifan",
+      "affiliation": "University of Science and Technology of China"
+    },
+    {
+      "name": "Gong, Wei",
+      "affiliation": "University of Science and Technology of China"
+    }
+  ],
+  "keywords": [
+    "OFDM backscatter",
+    "Wi-Fi backscatter",
+    "codeword translation",
+    "IEEE 802.11n",
+    "binary convolutional code",
+    "PerCom 2027"
+  ]
+}

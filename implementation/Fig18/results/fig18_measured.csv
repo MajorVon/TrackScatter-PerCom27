@@ -1,0 +1,6 @@
+method,scene,distance_m,covered_symbols,tag_bits,interface,timing_scope,error_bits,total_bits,target_packets,decoded_packets,correct_packets,duration_sec,correct_bits,timing_sum_sec,ber,throughput_kbps,decode_time_s
+FreeRider,LOS,0,1,8,cots_nic,payload encoding and tag decision,1578,6272,784,784,0,5,0,0.188946799491532,0.251594387755102,0,0.000241003570780016
+PD,LOS,0,1,24,sdr,coded-bit tag decoder; excludes SDR frontend,60,11712,490,488,480,2,11520,3.7074108,0.00512295081967213,5.76,0.00759715327868852
+R2D,LOS,0,1,8,cots_nic,payload encoding and tag decision,52,6272,784,784,768,5,6144,0.0960717010893859,0.00829081632653061,1.2288,0.000122540435062992
+RapidRider,LOS,0,1,24,sdr,coded-bit tag decoder; excludes SDR frontend,56,11712,490,488,481,2,11544,2.8589989,0.00478142076502732,5.772,0.00585860430327869
+TwoferScatter,LOS,0,1,8,cots_nic,payload encoding and tag decision,1304,6272,784,784,458,5,3664,0,0.207908163265306,0.7328,0

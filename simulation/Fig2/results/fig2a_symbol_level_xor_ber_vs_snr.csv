@@ -1,0 +1,6 @@
+SNR,numTrials,tagLen,N_tbps,startSymbolInd,tagBER,packetDetectFailRate,validTrialRate
+4,500,10,1,8,0.472185430463576,0.698,0.302
+8,500,10,1,8,0.253,0,1
+12,500,10,1,8,0.1948,0,1
+16,500,10,1,8,0.1922,0,1
+20,500,10,1,8,0.1998,0,1

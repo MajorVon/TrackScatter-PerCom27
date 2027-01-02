@@ -1,0 +1,6 @@
+capture_id,method,kind,file,reference_file,scene,distance_m,covered_symbols,truth_bits,interface,duration_sec,threshold,start_symbol,mcs,psdu_length,timing_repetitions
+fig18_R2D,R2D,pcap,pcap/fig18_cots_r1_5s.pcap,reference_payload.hex,LOS,0,1,01100000,cots_nic,5,20,13,0,254,1
+fig18_FreeRider,FreeRider,pcap,pcap/fig18_cots_r1_5s.pcap,reference_payload.hex,LOS,0,1,01100000,cots_nic,5,13,13,0,254,1
+fig18_TwoferScatter,TwoferScatter,pcap,pcap/fig18_cots_r1_5s.pcap,reference_payload.hex,LOS,0,1,01100000,cots_nic,5,13,13,0,254,1
+fig18_PD,PD,sdr,sdr/fig18_sdr_r1_2s.mat,reference_payload.hex,LOS,0,1,100110101001101010011010,sdr,2.0,13,13,0,254,1
+fig18_RapidRider,RapidRider,sdr,sdr/fig18_sdr_r1_2s.mat,reference_payload.hex,LOS,0,1,100110101001101010011010,sdr,2.0,13,13,0,254,1

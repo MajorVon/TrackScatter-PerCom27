@@ -1,0 +1,7 @@
+capture_id,method,kind,file,reference_file,scene,distance_m,covered_symbols,truth_bits,interface,duration_sec,threshold,start_symbol,mcs,psdu_length,timing_repetitions
+fig20_0p1m_R2D,R2D,pcap,pcap/fig20_cots_0p1m_60s.pcap,ref_cots_0p1m.hex,LOS,0.1,1,10011010,cots_nic,60.0,20,13,0,254,1
+fig20_0p1m_PD,PD,sdr,sdr/fig20_sdr_0p1m_2s.mat,ref_sdr_0p1m.hex,LOS,0.1,1,100110101001101010011010,sdr,2.0,20,13,0,254,1
+fig20_0p2m_R2D,R2D,pcap,pcap/fig20_cots_0p2m_60s.pcap,ref_cots_0p2m.hex,LOS,0.2,1,10011010,cots_nic,60.0,20,13,0,254,1
+fig20_0p2m_PD,PD,sdr,sdr/fig20_sdr_0p2m_1s.mat,ref_sdr_0p2m.hex,LOS,0.2,1,10011010,sdr,1.0,20,13,0,254,1
+fig20_0p3m_R2D,R2D,pcap,pcap/fig20_cots_0p3m_60s.pcap,ref_cots_0p3m.hex,LOS,0.3,1,10011010,cots_nic,60.0,20,13,0,254,1
+fig20_0p3m_PD,PD,sdr,sdr/fig20_sdr_0p3m_1s.mat,ref_sdr_0p3m.hex,LOS,0.3,1,10011010,sdr,1.0,20,13,0,254,1
