@@ -1,5 +1,7 @@
 # TrackScatter — PerCom 2027 Artifact
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25896753.svg)](https://doi.org/10.5281/zenodo.25896753)
+
 **Paper:** *The Validity Trap: Rethinking Codeword Translation for OFDM Backscatter* (PerCom 2027 Paper #265)  
 **Authors:** Minjie Feng, Shuang Qiao, Weiqi Wu, Yifan Yang, and Wei Gong (University of Science and Technology of China)  
 **Venue:** IEEE International Conference on Pervasive Computing and Communications (PerCom 2027)  
@@ -54,14 +56,14 @@ Artifact/
 
 ### Obtain the evaluated version
 
-Clone the evaluated Git tag `v0.1.0` or download the repository archive for that tag.
+Download and extract the [v0.1.0 archive on Zenodo](https://doi.org/10.5281/zenodo.25896754) or clone the corresponding Git tag.
 
 ```bash
 git clone --branch v0.1.0 https://github.com/MajorVon/TrackScatter-PerCom27.git
 cd TrackScatter-PerCom27
 ```
 
-Use the `v0.1.0` tag (or its GitHub release archive) to reproduce this artifact paper.
+The [Concept DOI](https://doi.org/10.5281/zenodo.25896753) follows the latest release. Use the version DOI or `v0.1.0` tag above to reproduce this artifact paper.
 
 ### Check the installation with Table I
 
